@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Thumbnail Generator",
+  "description": "A mobile-focused web application for YouTubers to create attractive thumbnails by uploading images or generating them with AI, editing them with text overlays and AI-powered filters, and exporting them in an optimized format.",
+  "requestFramePermissions": []
+}
